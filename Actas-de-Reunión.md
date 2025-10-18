@@ -31,7 +31,7 @@ Inicio del proyecto y reparto de tareas iniciales
 Durante esta primera reunión, el equipo comenzó analizando el enunciado del proyecto para comprender los objetivos generales y el alcance de la práctica.  
 También se debatieron los roles de cada integrante, para así poder comenzar a trabajar en paralelo en diferentes áreas del proyecto.  
 Se acordó lo siguiente:  
-• Dos integrantes se encargarán de los requisitos y casos de uso.
+• Dos integrantes se encargarán de los requisitos y casos de uso.  
 • Dos integrantes se centrarán en configurar el repositorio y la wiki de GitHub.  
 • Los otros dos trabajarán en los diagramas del sistema utilizando Visual Paradigm.
 
