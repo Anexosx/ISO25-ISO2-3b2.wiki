@@ -1,6 +1,6 @@
 <img width="460" height="184" alt="LogoESI_cabecera-1-1" src="https://github.com/user-attachments/assets/add3a308-9fec-41ac-8001-951df71d71bb" />
 
-# ¡Bienvenido a la Wiki del proyecto de ISO II, del grupo 3b2!
+# 📘¡Bienvenido a la Wiki del proyecto de ISO II, del grupo 3b2!
 
 ## Introducción
 
@@ -8,9 +8,7 @@ Esta wiki recopila toda la información relevante sobre el desarrollo de nuestro
 Aquí podrás encontrar las actas de reunión, avances, documentación técnica, entregas y reflexiones finales que iremos elaborando a lo largo del curso.
 El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a los miembros del equipo.
 
-
-
-## Integrantes del trabajo
+## 👥 Integrantes del trabajo
 
 | **Nombre** | **Rol** |
 |---------------|------------|
@@ -21,23 +19,29 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 | Blanca Alañón Molina | Experta en Maven |
 | Inés Chamorro Rubio | Secretaria |
 
-## Estructura de la Wiki
+## 🔧 Tecnologías Utilizadas en el Proyecto
 
-Actas de reunión: Registro de las decisiones, tareas y avances de cada sesión de trabajo.
-Planificación: Fechas clave, hitos y distribución de tareas.
-Documentación: Archivos técnicos, diagramas y documentos relevantes del proyecto.
-Autocrítica: Reflexión final sobre el proceso de desarrollo y las mejoras posibles.
+| **Herramienta** | **Versión** |
+|---------------|------------|
+| Visual Paradigm |  |
+| Microsoft Word |  |
+| Microsoft Excel |  |
+| Eclipse |  |
+| Maven |  |
 
-## Actas
+## 📂 Estructura de la Wiki
 
-W.I.P.
+• Actas de reunión: Registro de las decisiones, tareas y avances de cada sesión de trabajo.
+• Planificación: Fechas clave, hitos y distribución de tareas.
+• Documentación: Diagramas, modelos, especificaciones y materiales relevantes.
+• Autocrítica: Reflexión final sobre el proceso de desarrollo y las posibles mejoras.
 
+## 🔗 Recursos del Proyecto
 
-## Autocríticas sobre nuestro trabajo
+| **Documento** | **Enlace** |
+|---------------|------------|
+| (próximamente) | (próximamente) |
 
-Lo documentaremos cuando terminemos de desarrollar el proyecto previo a la entrega.
+## 🔗 Enlaces a Nuestros Repositorios
+En este apartado se incluyen los enlaces directos a los repositorios de los distintos problemas y entregas del proyecto.
 
-
-## Documentos suficientemente importates que debemos de adjuntar
-
-Nada de momento al respecto.
