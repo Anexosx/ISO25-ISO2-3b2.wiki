@@ -13,7 +13,7 @@ Hora de inicio: 15:30
 Hora de fin: 16:00  
 Medio: Reunión online (Discord)
 
-## 👥 Asistencia
+### 👥 Asistencia
 
 Ángel de la Osa Díaz Cambronero  
 Enrique Galiana Fernández-Calvillo  
@@ -22,11 +22,11 @@ Héctor García Rubio
 Blanca Alañón Molina  
 Inés Chamorro Rubio
 
-## 🧭 Tema principal
+### 🧭 Tema principal
 
 Inicio del proyecto y reparto de tareas iniciales
 
-## 🗂️ Detalles de la reunión
+### 🗂️ Detalles de la reunión
 
 Durante esta primera reunión, el equipo comenzó analizando el enunciado del proyecto para comprender los objetivos generales y el alcance de la práctica.  
 También se debatieron los roles de cada integrante, para así poder comenzar a trabajar en paralelo en diferentes áreas del proyecto.  
@@ -35,12 +35,12 @@ Se acordó lo siguiente:
 • Dos integrantes se centrarán en configurar el repositorio y la wiki de GitHub.  
 • Los otros dos trabajarán en los diagramas del sistema utilizando Visual Paradigm.
 
-## 📅 Planificación y acuerdos
+### 📅 Planificación y acuerdos
 
 • Se acordó realizar una reunión de seguimiento semanal para revisar el progreso y la coordinación entre grupos.  
 • Cada subgrupo deberá avanzar en su parte correspondiente antes de la próxima reunión.
 
-## 📌 Compromisos para la próxima reunión
+### 📌 Compromisos para la próxima reunión
 
 • Grupo de requisitos: avanzar en la especificación de los casos de uso principales.  
 • Grupo de GitHub: dejar lista la estructura del repositorio y la wiki.  
