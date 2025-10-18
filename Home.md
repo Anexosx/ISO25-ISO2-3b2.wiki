@@ -21,6 +21,12 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 | Blanca Alañón Molina | Experta en Maven |
 | Inés Chamorro Rubio | Secretaria |
 
+## Estructura de la Wiki
+
+Actas de reunión: Registro de las decisiones, tareas y avances de cada sesión de trabajo.
+Planificación: Fechas clave, hitos y distribución de tareas.
+Documentación: Archivos técnicos, diagramas y documentos relevantes del proyecto.
+Autocrítica: Reflexión final sobre el proceso de desarrollo y las mejoras posibles.
 
 ## Actas
 
