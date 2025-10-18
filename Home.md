@@ -5,7 +5,7 @@
 ## Introducción
 
 Esta wiki recopila toda la información relevante sobre el desarrollo de nuestro proyecto para la asignatura de Ingeniería del Software II. 
-Aquí podrás encontrar las actas de reunión, avances, documentación técnica, entregas y reflexiones finales que iremos elaborando a lo largo del curso.  
+Aquí podrás encontrar las actas de reunión, avances, documentación técnica, entregas y reflexiones finales que iremos elaborando a lo largo del curso. 
 El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a los miembros del equipo.
 
 ## 👥 Integrantes del trabajo
