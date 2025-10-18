@@ -4,18 +4,22 @@
 
 ## Introducción
 
-Aquí encontrarás todas las actas, actualizaciones, hitos, apuntes, actas que haremos sobre 
-nuestro proyecto para que el profesorado (y nosotros) pueda llevar un seguimiento actualizado del trabajo.
+Esta wiki recopila toda la información relevante sobre el desarrollo de nuestro proyecto para la asignatura de Ingeniería del Software II.
+Aquí podrás encontrar las actas de reunión, avances, documentación técnica, entregas y reflexiones finales que iremos elaborando a lo largo del curso.
+El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a los miembros del equipo.
+
 
 
 ## Integrantes del trabajo:
 
-- [COORDINADOR] Ángel de la Osa Diaz Cambronero
-- Enrique Galiana Fernández-Calvillo
-- Raúl Cabello Ávila
-- Héctor García Rubio
-- Blanca Alañón Molina
-- Inés Chamorro Rubio
+| **Nombre** | **Rol** |
+|---------------|------------|
+| Ángel de la Osa Díaz Cambronero | Coordinador |
+| Enrique Galiana Fernández-Calvillo | Experto en Git |
+| Raúl Cabello Ávila | Experto en Git |
+| Héctor García Rubio | Experto en Maven |
+| Blanca Alañón Molina | Experta en Maven |
+| Inés Chamorro Rubio | Secretaria |
 
 
 ## Actas
