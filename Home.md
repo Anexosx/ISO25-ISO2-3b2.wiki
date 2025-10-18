@@ -31,13 +31,10 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 
 ## 📂 Estructura de la Wiki
 
-• Actas de reunión: Registro de las decisiones, tareas y avances de cada sesión de trabajo.  
-
-• Planificación: Fechas clave, hitos y distribución de tareas.  
-
-• Documentación: Diagramas, modelos, especificaciones y materiales relevantes.  
-
-• Autocrítica: Reflexión final sobre el proceso de desarrollo y las posibles mejoras.
+• **Actas de reunión:** Registro de las decisiones, tareas y avances de cada sesión de trabajo.  
+• **Planificación:** Fechas clave, hitos y distribución de tareas.  
+• **Documentación:** Diagramas, modelos, especificaciones y materiales relevantes.  
+• **Autocrítica:** Reflexión final sobre el proceso de desarrollo y las posibles mejoras.
 
 ## 🔗 Recursos del Proyecto
 
