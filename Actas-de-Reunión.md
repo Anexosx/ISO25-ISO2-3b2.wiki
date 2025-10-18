@@ -8,9 +8,9 @@
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
-Fecha: 16/10/2025
-Hora de inicio: 15:30
-Hora de fin: 16:00
+Fecha: 16/10/2025  
+Hora de inicio: 15:30  
+Hora de fin: 16:00  
 Medio: Reunión online (Discord)
 
 ## 👥 Asistencia
