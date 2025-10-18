@@ -3,8 +3,8 @@
 ## 📋 Índice de Actas
 
 | **Nº Acta** | **Título** | **Fecha** |
-|--------------|-------------|------------|
-|   [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
+|:--------------:|:-------------:|:------------:|
+| [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
