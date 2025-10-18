@@ -10,7 +10,7 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 
 
 
-## Integrantes del trabajo:
+## Integrantes del trabajo
 
 | **Nombre** | **Rol** |
 |---------------|------------|
