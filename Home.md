@@ -14,10 +14,10 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 |---------------|------------|
 | Ángel de la Osa Díaz Cambronero | Coordinador |
 | Enrique Galiana Fernández-Calvillo | Experto en Git |
-| Raúl Cabello Ávila | Experto en Git |
+| Inés Chamorro Rubio | Experto en Git |
 | Héctor García Rubio | Experto en Maven |
 | Blanca Alañón Molina | Experta en Maven |
-| Inés Chamorro Rubio | Secretaria |
+| Raúl Cabello Ávila | Secretario |
 
 ## 🔧 Tecnologías Utilizadas en el Proyecto
 
