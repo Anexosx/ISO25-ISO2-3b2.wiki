@@ -53,7 +53,7 @@ Se acordó lo siguiente:
 |:--------------:|:-------------:|:------------:|
 | [2º](#acta-de-reunión-2---inicio-del-proyecto) | Inicio del Proyecto | 24/10/2025 |
 
-## 📑 Acta de Reunión 2 - Inicio del Proyecto
+## 📑 Acta de Reunión 2 - Continuación del Proyecto
 
 Fecha: 24/10/2025  
 Hora de inicio: 17:00  
