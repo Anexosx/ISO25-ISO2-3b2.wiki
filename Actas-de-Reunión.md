@@ -47,6 +47,44 @@ Se acordó lo siguiente:
 • Grupo de Visual Paradigm: crear los primeros diagramas del sistema.
 
 
+## 📋 Índice de Actas
+
+| **Nº Acta** | **Título** | **Fecha** |
+|:--------------:|:-------------:|:------------:|
+| [2º](#acta-de-reunión-2---inicio-del-proyecto) | Inicio del Proyecto | 24/10/2025 |
+
+## 📑 Acta de Reunión 2 - Inicio del Proyecto
+
+Fecha: 24/10/2025  
+Hora de inicio: 17:00  
+Hora de fin: 18:00  
+Medio: Reunión online (Discord)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina  
+Inés Chamorro Rubio
+
+### 🧭 Tema principal
+
+Revision de las tareas completadas, arganizacion y asignacion de prioridad en CDU y comienzo de creacion de la agenda
+
+### 🗂️ Detalles de la reunión
+
+Durante esta segunda reunión, el equipo comenzó revisando el trabajo realizado hasta la fecha de la revisión y continuo con la asignación de prioridades de los casos de uso yendo del 1-4 y se comenzó a desarrollar la agenda y demás aspectos en la hoja de cálculo.:  
+
+### 📅 Planificación y acuerdos
+
+• Se acordó desarrollar la agenda.  
+
+### 📌 Compromisos para la próxima reunión
+
+
+
 
 
 
