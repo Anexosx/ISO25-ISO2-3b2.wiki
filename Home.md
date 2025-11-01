@@ -19,15 +19,6 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 | Blanca Alañón Molina | Experta en Maven |
 | Raúl Cabello Ávila | Secretario |
 
-## 🔧 Tecnologías Utilizadas en el Proyecto
-
-| **Herramienta** | **Versión** |
-|---------------|------------|
-| Visual Paradigm |  |
-| Microsoft Word |  |
-| Microsoft Excel |  |
-| Eclipse |  |
-| Maven |  |
 
 ## 📂 Estructura de la Wiki
 
