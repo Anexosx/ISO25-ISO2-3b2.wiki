@@ -5,6 +5,7 @@
 | **Nº Acta** | **Título** | **Fecha** |
 |:--------------:|:-------------:|:------------:|
 | [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
+| [2º](#acta-de-reunión-2---avances-en-Casos-de-Uso-y-Planificación) | Avances en Casos de Uso y Planificación | 24/10/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -47,13 +48,8 @@ Se acordó lo siguiente:
 • Grupo de Visual Paradigm: crear los primeros diagramas del sistema.
 
 
-## 📋 Índice de Actas
 
-| **Nº Acta** | **Título** | **Fecha** |
-|:--------------:|:-------------:|:------------:|
-| [2º](#acta-de-reunión-2---inicio-del-proyecto) | Inicio del Proyecto | 24/10/2025 |
-
-## 📑 Acta de Reunión 2 - Continuación del Proyecto
+## 📑 Acta de Reunión 2 - Avances en Casos de Uso y Planificación
 
 Fecha: 24/10/2025  
 Hora de inicio: 17:00  
@@ -71,17 +67,25 @@ Inés Chamorro Rubio
 
 ### 🧭 Tema principal
 
-Revision de las tareas completadas, arganizacion y asignacion de prioridad en CDU y comienzo de creacion de la agenda
+Revisión de las tareas completadas, organización y asignación de prioridad en CDU y comienzo de creación de la agenda
 
 ### 🗂️ Detalles de la reunión
 
-Durante esta segunda reunión, el equipo comenzó revisando el trabajo realizado hasta la fecha de la revisión y continuo con la asignación de prioridades de los casos de uso yendo del 1-4 y se comenzó a desarrollar la agenda y demás aspectos en la hoja de cálculo.:  
+Durante esta segunda reunión, el grupo se centró en revisar y organizar el trabajo realizado hasta el momento.  
+Se elaboró un documento de Word con los casos de uso donde se indicaban sus prioridades. Además, se preparó un Excel de planificación.  
+El equipo también aprovechó la reunión para realizar pruebas de conexión con GitHub, asegurándose de que todos los integrantes tuvieran correctamente configurado el repositorio.  
+Se envió un correo al profesor de prácticas, adjuntando el Word de casos de uso con sus prioridades y planteando las dudas existentes sobre los siguientes pasos del desarrollo.
 
 ### 📅 Planificación y acuerdos
 
-• Se acordó desarrollar la agenda.  
+• Esperar respuesta del profesor para ver si vamos por buen camino y qué pasos debemos seguir a continuación.
+• Seguiremos con la reunión semanal para comentar avances y resolver dudas. 
 
 ### 📌 Compromisos para la próxima reunión
+
+• Revisar los comentarios o indicaciones del profesor.
+• Modificar la planificación si hace falta según el feedback.
+• Empezar a montar la estructura del sistema basándonos en la prioridades de los casos de uso.
 
 
 
