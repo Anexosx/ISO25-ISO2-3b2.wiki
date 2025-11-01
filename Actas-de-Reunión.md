@@ -78,13 +78,13 @@ Se envió un correo al profesor de prácticas, adjuntando el Word de casos de us
 
 ### 📅 Planificación y acuerdos
 
-• Esperar respuesta del profesor para ver si vamos por buen camino y qué pasos debemos seguir a continuación.
+• Esperar respuesta del profesor para ver si vamos por buen camino y qué pasos debemos seguir a continuación.  
 • Seguiremos con la reunión semanal para comentar avances y resolver dudas. 
 
 ### 📌 Compromisos para la próxima reunión
 
-• Revisar los comentarios o indicaciones del profesor.
-• Modificar la planificación si hace falta según el feedback.
+• Revisar los comentarios o indicaciones del profesor.  
+• Modificar la planificación si hace falta según el feedback.  
 • Empezar a montar la estructura del sistema basándonos en la prioridades de los casos de uso.
 
 
