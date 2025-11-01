@@ -40,7 +40,7 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 
 | **Documento** | **Enlace** |
 |---------------|------------|
-| (próximamente) | (próximamente) |
+| Casos de Uso | [📄 Descargar](https://github.com/ISO25-ISO2-3B2.wiki/blob/main/Priorizacion_Casos_de_Uso.docx?raw=true) |
 
 ## 🔗 Enlaces a Nuestros Repositorios
 En este apartado se incluyen los enlaces directos a los repositorios de los distintos problemas y entregas del proyecto.
