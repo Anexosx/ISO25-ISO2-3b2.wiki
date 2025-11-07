@@ -89,6 +89,66 @@ Se envió un correo al profesor de prácticas, adjuntando el Word de casos de us
 
 
 
+## 📑 Acta de Reunión 3 - 
+
+Fecha: 31/10/2025  
+Hora de inicio: 17:00  
+Hora de fin: ---
+Medio: Reunión online (Discord)
+
+### 👥 Asistencia
+
+---
+
+### 🧭 Tema principal
+
+---
+
+### 🗂️ Detalles de la reunión
+
+---
+
+### 📅 Planificación y acuerdos
+
+---
+
+### 📌 Compromisos para la próxima reunión
+
+---
+
+
+
+## 📑 Acta de Reunión 4 - Empezando el desarrollo del proyecto
+
+Fecha: 7/11/2025  
+Hora de inicio: 17:00  
+Hora de fin: ---
+Medio: Reunión online (Discord)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina
+
+### 🧭 Tema principal
+
+---
+
+### 🗂️ Detalles de la reunión
+
+---
+
+### 📅 Planificación y acuerdos
+
+---
+
+### 📌 Compromisos para la próxima reunión
+
+---
+
 
 
 
