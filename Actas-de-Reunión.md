@@ -120,11 +120,9 @@ Al empezar enseguida el desarrollo, nuestros expertos en Maven están dando su �
 ### 📅 Planificación y acuerdos
 
 • Consultar con el profesorado sobre el progreso adecuado del trabajo para continuar
-
 • Terminar los documentos de la planificación
 
 ### 📌 Compromisos para la próxima reunión
 
 • Acorde con lo que nos sugieran, tenerlo preparado para la siguiente reunión
-
 • Subir los documentos terminados para la próxima reunión
