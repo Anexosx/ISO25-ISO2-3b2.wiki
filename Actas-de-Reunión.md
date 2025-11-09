@@ -6,8 +6,7 @@
 |:--------------:|:-------------:|:------------:|
 | [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
 | [2º](#acta-de-reunión-2---avances-en-Casos-de-Uso-y-Planificación) | Avances en Casos de Uso y Planificación | 24/10/2025 |
-| [3º](#acta-de-reunión-3---) |  | 31/10/2025 |
-| [4º](#acta-de-reunión-4---) |  | 7/11/2025 |
+| [3º](#acta-de-reunión-3---terminacion-de-planificacion-y-preparativos) |  | 7/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -91,40 +90,11 @@ Se envió un correo al profesor de prácticas, adjuntando el Word de casos de us
 
 
 
-## 📑 Acta de Reunión 3 - 
+## 📑 Acta de Reunión 3 - Terminación de planificación y preparativos
 
 Fecha: 31/10/2025  
 Hora de inicio: 17:00  
-Hora de fin: ---
-Medio: Reunión online (Discord)
-
-### 👥 Asistencia
-
----
-
-### 🧭 Tema principal
-
----
-
-### 🗂️ Detalles de la reunión
-
----
-
-### 📅 Planificación y acuerdos
-
----
-
-### 📌 Compromisos para la próxima reunión
-
----
-
-
-
-## 📑 Acta de Reunión 4 - Empezando el desarrollo del proyecto
-
-Fecha: 7/11/2025  
-Hora de inicio: 17:00  
-Hora de fin: ---
+Hora de fin: 18:00 
 Medio: Reunión online (Discord)
 
 ### 👥 Asistencia
@@ -133,24 +103,25 @@ Medio: Reunión online (Discord)
 Enrique Galiana Fernández-Calvillo  
 Raúl Cabello Ávila  
 Héctor García Rubio  
-Blanca Alañón Molina
+Blanca Alañón Molina  
 
 ### 🧭 Tema principal
 
----
+Terminar de planificar el proyecto y documentarlo, y hacer preparativos para el desarrollo
 
 ### 🗂️ Detalles de la reunión
 
----
+Hemos estado proponiendo algunos cambios para la planificación de nuestro proyecto; tenemos algunas dudas, por lo que preguntaremos
+al profesorado para no confundirnos en nuestro camino.
+Tenemos varios documentos acorde con nuestra planificación empezados, pero no terminados. Hemos asignado varias personas para terminar los
+documentos, y posteriormente subirlos al GitHub para poder consultarlos.
+Al empezar enseguida el desarrollo, nuestros expertos en Maven están dando su último empujon investigando cómo explotar su funcionalidad.
 
 ### 📅 Planificación y acuerdos
 
----
+• Consultar con el profesorado sobre el progreso adecuado del trabajo para continuar
 
 ### 📌 Compromisos para la próxima reunión
 
----
-
-
-
-
+• Acorde con lo que nos sugieran, tenerlo preparado para la siguiente reunión
+• Terminar los documentos de la planificación, y cuando esten todos subirlos a la wiki de GitHub
