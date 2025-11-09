@@ -92,9 +92,9 @@ Se envió un correo al profesor de prácticas, adjuntando el Word de casos de us
 
 ## 📑 Acta de Reunión 3 - Terminación de planificación y preparativos
 
-Fecha: 31/10/2025
-Hora de inicio: 17:00
-Hora de fin: 18:00
+Fecha: 31/10/2025  
+Hora de inicio: 17:00  
+Hora de fin: 18:00  
 Medio: Reunión online (Discord)
 
 ### 👥 Asistencia
@@ -119,12 +119,10 @@ Al empezar enseguida el desarrollo, nuestros expertos en Maven están dando su �
 
 ### 📅 Planificación y acuerdos
 
-• Consultar con el profesorado sobre el progreso adecuado del trabajo para continuar
-
+• Consultar con el profesorado sobre el progreso adecuado del trabajo para continuar  
 • Terminar los documentos de la planificación
 
 ### 📌 Compromisos para la próxima reunión
 
-• Acorde con lo que nos sugieran, tenerlo preparado para la siguiente reunión
-
+• Acorde con lo que nos sugieran, tenerlo preparado para la siguiente reunión  
 • Subir los documentos terminados para la próxima reunión
