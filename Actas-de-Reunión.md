@@ -7,6 +7,7 @@
 | [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
 | [2º](#acta-de-reunión-2---avances-en-Casos-de-Uso-y-Planificación) | Avances en Casos de Uso y Planificación | 24/10/2025 |
 | [3º](#acta-de-reunión-3---terminacion-de-planificacion-y-preparativos) | Terminación de planificación y preparativos | 7/11/2025 |
+| [4º](#acta-de-reunión-3---post-charla-con-el-profesorado) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -126,3 +127,39 @@ Al empezar enseguida el desarrollo, nuestros expertos en Maven están dando su �
 
 • Acorde con lo que nos sugieran, tenerlo preparado para la siguiente reunión  
 • Subir los documentos terminados para la próxima reunión
+
+
+
+## 📑 Acta de Reunión 4 - Post-Charla con el profesorado para toma de decisiones
+
+Fecha: 11/10/2025  
+Hora de inicio: 16:00  
+Hora de fin: 16:15  
+Medio: Reunión online (Discord)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina   
+Inés Chamorro Rubio
+
+### 🧭 Tema principal
+
+Depués de tener una charla con Moisés para ver detalles del trabajo teórico y casos de uso, hemos quedado para acordar varias cosas previas para el viernes
+
+### 🗂️ Detalles de la reunión
+
+Ha sido una reunión bastante corta, hemos charlado con los compañeros que no han estado con Moisés para contarnos lo que nos ha aconsejado. En base a lo que nos ha dicho, nos hemos repartido el trabajo para documentar los cambios que hacen falta, y tenerlos preparados para este viernes en la siguiente reunión. También hemos comentado las ramas del github, ir creándolas para el proyecto y ya tenerlas creadas para cuando empecemos el desarrollo.
+
+### 📅 Planificación y acuerdos
+
+• Hemos comentado la charla que hemos tenido con Moisés más tranquilamente entre todos  
+• Consultada información sobre las ramas en GitHub
+
+### 📌 Compromisos para la próxima reunión
+
+• Tener los documentos listos, para entregar el Trabajo Teórico 1, y subir la documentación a la wiki de GitHub  
+• Tener las ramas creadas, y que los expertos ayuden a los demás para entender y usarlas en el desarrollo
