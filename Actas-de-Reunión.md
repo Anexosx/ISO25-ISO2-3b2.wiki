@@ -7,7 +7,7 @@
 | [1º](#acta-de-reunión-1---inicio-del-proyecto) | Inicio del Proyecto | 16/10/2025 |
 | [2º](#acta-de-reunión-2---avances-en-Casos-de-Uso-y-Planificación) | Avances en Casos de Uso y Planificación | 24/10/2025 |
 | [3º](#acta-de-reunión-3---terminacion-de-planificacion-y-preparativos) | Terminación de planificación y preparativos | 7/11/2025 |
-| [4º](#acta-de-reunión-3---post-charla-con-el-profesorado) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
+| [4º](#acta-de-reunión-4---post-charla-con-el-profesorado) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
