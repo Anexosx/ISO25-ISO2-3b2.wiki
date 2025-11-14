@@ -8,8 +8,9 @@
 | [2º](#acta-de-reunión-2---avances-en-Casos-de-Uso-y-Planificación) | Avances en Casos de Uso y Planificación | 24/10/2025 |
 | [3º](#acta-de-reunión-3---terminacion-de-planificacion-y-preparativos) | Terminación de planificación y preparativos | 7/11/2025 |
 | [4º](#acta-de-reunión-4---post-charla-con-el-profesorado) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
+| [5º](#acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
 
-## 📑 Acta de Reunión 1 - Inicio del Proyecto
+## [1º] 📑 Acta de Reunión 1 - Inicio del Proyecto
 
 Fecha: 16/10/2025  
 Hora de inicio: 15:30  
@@ -51,7 +52,7 @@ Se acordó lo siguiente:
 
 
 
-## 📑 Acta de Reunión 2 - Avances en Casos de Uso y Planificación
+## [2º] 📑 Acta de Reunión 2 - Avances en Casos de Uso y Planificación
 
 Fecha: 24/10/2025  
 Hora de inicio: 17:00  
@@ -132,7 +133,7 @@ Al empezar enseguida el desarrollo, nuestros expertos en Maven están dando su �
 
 ## 📑 Acta de Reunión 4 - Post-Charla con el profesorado para toma de decisiones
 
-Fecha: 11/10/2025  
+Fecha: 11/11/2025  
 Hora de inicio: 16:00  
 Hora de fin: 16:15  
 Medio: Reunión online (Discord)
@@ -163,3 +164,39 @@ Ha sido una reunión bastante corta, hemos charlado con los compañeros que no h
 
 • Tener los documentos listos, para entregar el Trabajo Teórico 1, y subir la documentación a la wiki de GitHub  
 • Tener las ramas creadas, y que los expertos ayuden a los demás para entender y usarlas en el desarrollo
+
+
+
+## 📑 Acta de Reunión 5 - Acabando planificaciones y documentos
+
+Fecha: 14/11/2025  
+Hora de inicio: 17:00  
+Hora de fin: 17:45  
+Medio: Reunión online (Microsoft Teams)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina   
+Inés Chamorro Rubio
+
+### 🧭 Tema principal
+
+Nos hemos reunido a la misma hora de todas las semanas, para comprobar la documentación, corregir fallos de esta, para poder validarla y entregar los documentos hechos.
+
+### 🗂️ Detalles de la reunión
+
+En esta reunión, hemos estado revisando los documentos de calidad, gestión de la configuración y proceso unificado. Hemos comprobado que esté todo de manera correcta redactada y bien propuesta (sin ambigüedades entre documentos), y posteriormente pasarlo a PDF y en breves subirlo aquí a GitHub.  
+En cuanto al tema de las ramas, hemos decidido preguntar al profesorado junto con nuestro diagrama de casos de uso, que lo hemos ido desarrollando a la vez que la planificación para ser más productivos y ahorrar tiempo de trabajo. Cuando nos responda, si nos da luz verde para empezar con el desarrollo, los expertos en GitHub verán cómo hacer la distribución de ramas para todos.
+
+### 📅 Planificación y acuerdos
+
+• Hemos terminado y revisado la documentación con respecto al planteamiento del proyecto (Calidad, Gestión de Configuración y Proceso Unificado)  
+• Hemos preguntado al profesor de prácticas sobre nuestro rumbo en el trabajo, para ver si podemos empezar a ramificar el GitHub y así poder comenzar el desarrollo
+
+### 📌 Compromisos para la próxima reunión
+
+• Tener una idea clara con lo que nos diga el profesor, para poder seguir en un rumbo seguro con el trabajo.
