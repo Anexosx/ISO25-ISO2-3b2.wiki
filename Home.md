@@ -29,9 +29,12 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 
 ## 🔗 Recursos del Proyecto
 
-| **Documento** | **Enlace** |
-|---------------|------------|
-| Casos de Uso | [📄 Descargar](https://github.com/Anexosx/ISO25-ISO2-3b2.wiki/blob/main/Casos_de_Uso.docx?raw=true) |
+| **Documento** | **Enlace** | **Día** |
+|---------------|------------|---------|
+| Casos de Uso | [📄 Descargar](https://github.com/Anexosx/ISO25-ISO2-3b2.wiki/blob/main/Casos_de_Uso.docx?raw=true) | --- |
+| Calidad | [📄 Descargar](https://github.com/user-attachments/files/23552817/ISO_Calidad.pdf) | 14/11/2025 |
+| Plan de Gestión de Configuración | [📄 Descargar](https://github.com/user-attachments/files/23552827/Plan.de.Gestion.de.Configuracion.pdf) | 14/11/2025 |
+| Proceso Unificado de Desarrollo | [📄 Descargar](https://github.com/user-attachments/files/23552831/PROCESO.UNIFICADO.DE.DESARROLLO.pdf) | 14/11/2025 |
 
 ## 🔗 Enlaces a Nuestros Repositorios
 En este apartado se incluyen los enlaces directos a los repositorios de los distintos problemas y entregas del proyecto.
