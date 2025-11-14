@@ -10,7 +10,7 @@
 | [4º](#acta-de-reunión-4---post-charla-con-el-profesorado) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
 | [5º](#acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
 
-## [1º] 📑 Acta de Reunión 1 - Inicio del Proyecto
+## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
 Fecha: 16/10/2025  
 Hora de inicio: 15:30  
