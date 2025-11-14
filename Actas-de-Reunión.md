@@ -52,7 +52,7 @@ Se acordó lo siguiente:
 
 
 
-## [2º] 📑 Acta de Reunión 2 - Avances en Casos de Uso y Planificación
+## 📑 Acta de Reunión 2 - Avances en Casos de Uso y Planificación
 
 Fecha: 24/10/2025  
 Hora de inicio: 17:00  
