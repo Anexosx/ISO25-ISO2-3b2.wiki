@@ -150,7 +150,7 @@ Inés Chamorro Rubio
 
 ### 🧭 Tema principal
 
-Depués de tener una charla con Moisés para ver detalles del trabajo teórico y casos de uso, hemos quedado para acordar varias cosas previas para el viernes
+Después de tener una charla con Moisés para ver detalles del trabajo teórico y casos de uso, hemos quedado para acordar varias cosas previas para el viernes
 
 ### 🗂️ Detalles de la reunión
 
@@ -208,7 +208,7 @@ En cuanto al tema de las ramas, hemos decidido preguntar al profesorado junto co
 
 Fecha: 21/11/2025  
 Hora de inicio: 17:00  
-Hora de fin: ---
+Hora de fin: 17:35
 Medio: Reunión online (Microsoft Teams)
 
 ### 👥 Asistencia
@@ -222,17 +222,19 @@ Inés Chamorro Rubio
 
 ### 🧭 Tema principal
 
----
+Después de crear las ramas, hemos hablado sobre cómo empezar a realizar los Grupos Funcionales uno a uno en esta reunión. Hemos recopilado las preguntas para subirlas al campus. También hemos hablado sobre los repositorios y las parejas para el trabajo 2, y ver los repositorios.
 
 ### 🗂️ Detalles de la reunión
 
----
+En esta reunión, hemos estado hablando sobre cómo distribuirnos los Grupos Funcionales que hemos visto conveniente tener para el proyecto. Pero antes de poner fechas y hacer trabajo que puede quedar invalidado, hemos decidido hacer una tutoría con Jared para que nos de el visto bueno antes de hacer código basura. También hemos estado viendo las preguntas que hay que entregar esta noche, y hemos dejado listas las parejas para el trabajo teórico e ir empezándolo cuanto más pronto mejor.
 
 ### 📅 Planificación y acuerdos
 
-• ---  
-• ---
+• Tener tutoría con Jared para preguntarle sobre los Grupos Funcionales y fechas  
+• Hemos acordado las parejas para el trabajo teórico 2  
+• Ver los nuevos repositorios que necesitamos en el trabajo para el trabajo teórico 2
 
 ### 📌 Compromisos para la próxima reunión
 
-• ---
+• En base a lo que nos diga Jared, tener preparado los Grupos Funcionales para ponerlo en marcha  
+• Tener los nuevos repositorios creados y los enlaces en la wiki del GitHub
