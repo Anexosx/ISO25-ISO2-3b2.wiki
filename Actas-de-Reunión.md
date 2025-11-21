@@ -9,7 +9,7 @@
 | [3º](#-acta-de-reunión-3---terminación-de-planificación-y-preparativos) | Terminación de planificación y preparativos | 7/11/2025 |
 | [4º](#-acta-de-reunión-4---post-charla-con-el-profesorado-para-toma-de-decisiones) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
 | [5º](#-acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
-| [6º](#-acta-de-reunión-6---distribución-del-desarrollo-y-ramas) | Distribución del desarrollo y ramas | 21/11/2025 |
+| [6º](#-acta-de-reunión-6---distribución-del-desarrollo-y-grupos-funcionales) | Distribución del desarrollo y grupos funcionales | 21/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -204,7 +204,7 @@ En cuanto al tema de las ramas, hemos decidido preguntar al profesorado junto co
 
 
 
-## 📑 Acta de Reunión 6 - Distribución del desarrollo y ramas
+## 📑 Acta de Reunión 6 - Distribución del desarrollo y grupos funcionales
 
 Fecha: 21/11/2025  
 Hora de inicio: 17:00  
