@@ -39,7 +39,7 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 ## 🔗 Enlaces a Nuestros Repositorios
 En este apartado se incluyen los enlaces directos a los repositorios de los distintos problemas y entregas del proyecto.
 
-Problema 1: https://github.com/Anexosx/Problema-1-ISO25-ISO2-3b2
-Problema 2: https://github.com/Anexosx/Problema-2-ISO25-ISO2-3b2
+Problema 1: https://github.com/Anexosx/Problema-1-ISO25-ISO2-3b2  
+Problema 2: https://github.com/Anexosx/Problema-2-ISO25-ISO2-3b2  
 Problema 3: https://github.com/Anexosx/Problema-3-ISO25-ISO2-3b2
 
