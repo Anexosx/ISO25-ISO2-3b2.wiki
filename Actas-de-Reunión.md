@@ -10,6 +10,7 @@
 | [4º](#-acta-de-reunión-4---post-charla-con-el-profesorado-para-toma-de-decisiones) | Post-Charla con el profesorado para toma de decisiones | 11/11/2025 |
 | [5º](#-acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
 | [6º](#-acta-de-reunión-6---distribución-del-desarrollo-y-grupos-funcionales) | Distribución del desarrollo y grupos funcionales | 21/11/2025 |
+| [7º](#-acta-de-reunión-7---primeros-componentes) | Primeros componentes | 25/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -238,3 +239,35 @@ En esta reunión, hemos estado hablando sobre cómo distribuirnos los Grupos Fun
 
 • En base a lo que nos diga Jared, tener preparado los Grupos Funcionales para ponerlo en marcha  
 • Tener los nuevos repositorios creados y los enlaces en la wiki del GitHub
+
+
+## 📑 Acta de Reunión 7 - Primeros componentes
+
+Fecha: 25/11/2025  
+Hora de inicio: 16:00  
+Hora de fin: 16:25
+Medio: Reunión online (Microsoft Teams)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Héctor García Rubio  
+Blanca Alañón Molina   
+Inés Chamorro Rubio
+
+### 🧭 Tema principal
+
+Después de hablar con Jared el lunes, nos hemos reunido hoy Martes 25 de noviembre para distribuirnos los componentes y avanzar en el proyecto
+
+### 🗂️ Detalles de la reunión
+
+En esta reunión, hemos estado comentando lo que nos contó Jared para refrescar un poco la memoria, y acto seguido nos hemos puesto a distribuirnos los componentes para ir implementándolos en el desarrollo del proyecto y poder ir subiéndolo al GitHub
+
+### 📅 Planificación y acuerdos
+
+• Nos hemos distribuido los 4 primeros componentes, cliente y servidor. (Un total de 8)
+
+### 📌 Compromisos para la próxima reunión
+
+• Hemos dado de tiempo hasta el domingo para tenerlos hechos, pero cuantos más haya hechos para la reunión del viernes, mejor, ya que seguiremos distribuyéndonos el trabajo en la siguiente reunión.
