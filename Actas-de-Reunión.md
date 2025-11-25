@@ -209,7 +209,7 @@ En cuanto al tema de las ramas, hemos decidido preguntar al profesorado junto co
 
 Fecha: 21/11/2025  
 Hora de inicio: 17:00  
-Hora de fin: 17:35
+Hora de fin: 17:35  
 Medio: Reunión online (Microsoft Teams)
 
 ### 👥 Asistencia
@@ -245,7 +245,7 @@ En esta reunión, hemos estado hablando sobre cómo distribuirnos los Grupos Fun
 
 Fecha: 25/11/2025  
 Hora de inicio: 16:00  
-Hora de fin: 16:25
+Hora de fin: 16:25  
 Medio: Reunión online (Microsoft Teams)
 
 ### 👥 Asistencia
