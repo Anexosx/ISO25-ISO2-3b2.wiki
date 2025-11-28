@@ -11,6 +11,7 @@
 | [5º](#-acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
 | [6º](#-acta-de-reunión-6---distribución-del-desarrollo-y-grupos-funcionales) | Distribución del desarrollo y grupos funcionales | 21/11/2025 |
 | [7º](#-acta-de-reunión-7---primeros-componentes) | Primeros componentes | 25/11/2025 |
+| [8º](#-acta-de-reunión-8---asignación de más-componentes) | Asignación de más componentes | 28/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
@@ -241,6 +242,7 @@ En esta reunión, hemos estado hablando sobre cómo distribuirnos los Grupos Fun
 • Tener los nuevos repositorios creados y los enlaces en la wiki del GitHub
 
 
+
 ## 📑 Acta de Reunión 7 - Primeros componentes
 
 Fecha: 25/11/2025  
@@ -271,3 +273,38 @@ En esta reunión, hemos estado comentando lo que nos contó Jared para refrescar
 ### 📌 Compromisos para la próxima reunión
 
 • Hemos dado de tiempo hasta el domingo para tenerlos hechos, pero cuantos más haya hechos para la reunión del viernes, mejor, ya que seguiremos distribuyéndonos el trabajo en la siguiente reunión.
+
+
+
+## 📑 Acta de Reunión 8 - Asignación de más componentes
+
+Fecha: 28/11/2025  
+Hora de inicio: 17:00  
+Hora de fin: 16:20  
+Medio: Reunión online (Microsoft Teams)
+
+### 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina   
+Inés Chamorro Rubio
+
+### 🧭 Tema principal
+
+Nos hemos reunido para seguir asignándonos componentes semanales como dice la planificación.
+
+### 🗂️ Detalles de la reunión
+
+En esta reunión, hemos asignado más componentes a cada uno de los trabajadores para ir trabajando y avanzando en el proyecto. También, hemos creado dos
+módulos (uno Cliente y uno Servidor), ya que hemos observado que nos servirían de mucho al implementar el programa.
+
+### 📅 Planificación y acuerdos
+
+• Nos hemos distribuido los 4 siguientes componentes, cliente y servidor. (Un total de 8)
+
+### 📌 Compromisos para la próxima reunión
+
+• Tener todos los componentes restantes hechos para la reunión programada para el 5/12/2025
