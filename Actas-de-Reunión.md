@@ -11,7 +11,7 @@
 | [5º](#-acta-de-reunión-5---acabando-planificaciones-y-documentos) | Acabando planificaciones y documentos | 14/11/2025 |
 | [6º](#-acta-de-reunión-6---distribución-del-desarrollo-y-grupos-funcionales) | Distribución del desarrollo y grupos funcionales | 21/11/2025 |
 | [7º](#-acta-de-reunión-7---primeros-componentes) | Primeros componentes | 25/11/2025 |
-| [8º](#-acta-de-reunión-8---asignación de más-componentes) | Asignación de más componentes | 28/11/2025 |
+| [8º](#-acta-de-reunión-8---asignación-de-más-componentes) | Asignación de más componentes | 28/11/2025 |
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
 
