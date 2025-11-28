@@ -280,7 +280,7 @@ En esta reunión, hemos estado comentando lo que nos contó Jared para refrescar
 
 Fecha: 28/11/2025  
 Hora de inicio: 17:00  
-Hora de fin: 16:20  
+Hora de fin: 17:20  
 Medio: Reunión online (Microsoft Teams)
 
 ### 👥 Asistencia
