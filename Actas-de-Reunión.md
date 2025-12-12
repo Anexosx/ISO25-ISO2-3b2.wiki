@@ -313,17 +313,17 @@ módulos (uno Cliente y uno Servidor), ya que hemos observado que nos servirían
 
 ## 📑 Acta de Reunión 9 - Seguimiento y reasignación de componentes
 
-Fecha: 5/12/2025
-Hora de inicio: 17:00
-Hora de fin: 17:15
-Medio: Reunión online (Microsoft Teams)
+Fecha: 5/12/2025  
+Hora de inicio: 17:00  
+Hora de fin: 17:15  
+Medio: Reunión online (Microsoft Teams)  
 
 ### 👥 Asistencia
 
-Enrique Galiana Fernández-Calvillo
-Raúl Cabello Ávila
-Héctor García Rubio
-Blanca Alañón Molina
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina  
 Inés Chamorro Rubio  
 
 ### 🧭 Tema principal
@@ -332,19 +332,18 @@ Seguimiento del desarrollo, reasignación de componentes y limpieza de ramas del
 
 ### 🗂️ Detalles de la reunión
 
-En esta reunión se ha realizado un seguimiento del estado actual del desarrollo del proyecto.
-Se ha continuado con la asignación de componentes, distribuyéndose los 4 siguientes componentes entre los integrantes del equipo para continuar avanzando según la planificación establecida.
+En esta reunión hemos realizado un seguimiento del estado actual del desarrollo del proyecto.
+Hemos continuado con la asignación de componentes, distribuyendo los 4 siguientes componentes entre los integrantes del equipo para continuar avanzando según la planificación establecida.
 
-Además, se ha revisado el estado de las ramas del repositorio de GitHub y se ha decidido eliminar la rama featureComponente07Cliente, ya que fue creada como prueba y contenía errores al haberse generado por equivocación.
+Además, hemos revisado el estado de las ramas del repositorio de GitHub y hemos decidido eliminar la rama featureComponente07Cliente, ya que fue creada como prueba y contenía errores al haberse generado por equivocación.
 
 La reunión ha sido breve y centrada principalmente en la organización del trabajo y en asegurar que el repositorio se mantenga limpio y correctamente estructurado.
 
 ### 📅 Planificación y acuerdos
 
-• Reasignación de los 4 siguientes componentes del proyecto
-• Eliminación de la rama featureComponente07Cliente por no ser válida
-• Mantener el ritmo de trabajo establecido en reuniones anteriores
+• Reasignación de los 4 siguientes componentes del proyecto  
+• Mantener el ritmo de trabajo establecido en reuniones anteriores  
 
-📌 Compromisos para la próxima reunión
+### 📌 Compromisos para la próxima reunión
 
 • Tener todos los componentes finalizados para la reunión programada el 12/12/2025
