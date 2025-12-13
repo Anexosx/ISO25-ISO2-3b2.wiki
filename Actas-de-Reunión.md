@@ -13,6 +13,8 @@
 | [7º](#-acta-de-reunión-7---primeros-componentes) | Primeros componentes | 25/11/2025 |
 | [8º](#-acta-de-reunión-8---asignación-de-más-componentes) | Asignación de más componentes | 28/11/2025 |
 | [9º](#-acta-de-reunión-9---seguimiento-y-reasignación-de-componentes) | Seguimiento y reasignación de componentes | 5/12/2025 |
+| [10º](#-acta-de-reunión-10---reorganización-final-de-componentes) | Reorganización final de componentes | 12/12/2025 |
+
 
 
 ## 📑 Acta de Reunión 1 - Inicio del Proyecto
@@ -347,3 +349,42 @@ La reunión ha sido breve y centrada principalmente en la organización del trab
 ### 📌 Compromisos para la próxima reunión
 
 • Tener todos los componentes finalizados para la reunión programada el 12/12/2025
+
+### 📑 Acta de Reunión 10 - Reorganización final de componentes
+
+Fecha: 12/12/2025  
+Hora de inicio: 17:00  
+Hora de fin: 17:15  
+Medio: Reunión online (Microsoft Teams)  
+
+## 👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina  
+Inés Chamorro Rubio  
+
+## 🧭 Tema principal
+
+Reorganización final de componentes y planificación del cierre del desarrollo
+
+## 🗂️ Detalles de la reunión
+
+Hemos asignado los componentes que faltaban, distribuyendo los últimos 4 componentes entre los miembros del equipo.  
+
+Además, hemos establecido que todos los componentes deberán estar terminados como máximo el miércoles 17/12/2025, de forma que para el viernes se puedan integrar y unificar todos los cambios en la rama main del repositorio de GitHub.  
+
+La reunión ha servido para dejar cerrada la planificación final del desarrollo y coordinar el trabajo de integración.
+
+## 📅 Planificación y acuerdos
+
+• Reasignación de los mismos 4 componentes entre los integrantes  
+• Establecer el miércoles como fecha límite para finalizar los componentes  
+• Integrar todos los componentes en la rama main el viernes  
+
+## 📌 Compromisos para la próxima reunión
+
+• Tener todos los componentes completamente finalizados  
+• Dejar el proyecto unificado y estable en la rama main  
