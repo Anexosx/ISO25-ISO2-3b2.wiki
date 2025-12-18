@@ -14,6 +14,8 @@
 | [8º](#-acta-de-reunión-8---asignación-de-más-componentes) | Asignación de más componentes | 28/11/2025 |
 | [9º](#-acta-de-reunión-9---seguimiento-y-reasignación-de-componentes) | Seguimiento y reasignación de componentes | 5/12/2025 |
 | [10º](#-acta-de-reunión-10---reorganización-final-de-componentes) | Reorganización final de componentes | 12/12/2025 |
+| [11º](#-acta-de-reunión-11---revisión-final-antes-de-la-entrega) | Revisión final antes de la entrega | 19/12/2025 |
+
 
 
 
@@ -388,3 +390,43 @@ La reunión ha servido para dejar cerrada la planificación final del desarrollo
 
 • Tener todos los componentes completamente finalizados  
 • Dejar el proyecto unificado y estable en la rama main  
+
+### 📑 Acta de Reunión 11 - Revisión final antes de la entrega
+
+Fecha: 18/12/2025
+Hora de inicio: 18:30
+Hora de fin: 18:50
+Medio: Reunión online (Microsoft Teams)
+
+👥 Asistencia
+
+Ángel de la Osa Díaz Cambronero
+Enrique Galiana Fernández-Calvillo
+Raúl Cabello Ávila
+Héctor García Rubio
+Blanca Alañón Molina
+Inés Chamorro Rubio
+
+## 🧭 Tema principal
+
+Revisión del estado del proyecto y cierre de tareas finales antes de la entrega
+
+## 🗂️ Detalles de la reunión
+
+En esta reunión, realizada el día previo a la entrega del trabajo, hemos revisado el estado general del proyecto para comprobar cómo íbamos y detectar qué tareas quedaban pendientes para los detalles finales.
+
+Tras la revisión, hemos identificado que aún quedaban por realizar los tests de los componentes, mergear todos los componentes a la rama principal, realizar las conclusiones y autocríticas en la wiki y dejar finalizados los documentos correspondientes al trabajo teórico para su entrega.
+
+Además, hemos acordado añadir en la wiki de los repositorios de los problemas el enlace al repositorio principal del proyecto.
+
+## 📅 Planificación y acuerdos
+
+• Realizar los tests de los componentes  
+• Mergear todos los componentes a la rama main  
+• Completar las autocríticas en la wiki  
+• Finalizar y dejar listos los documentos del trabajo teórico  
+• Añadir el enlace del repositorio principal en la wiki de los repositorios de los problemas  
+
+## 📌 Compromisos finales
+
+• Dejar todo el proyecto completamente finalizado y preparado para la entrega
