@@ -352,14 +352,14 @@ La reunión ha sido breve y centrada principalmente en la organización del trab
 
 • Tener todos los componentes finalizados para la reunión programada el 12/12/2025
 
-### 📑 Acta de Reunión 10 - Reorganización final de componentes
+## 📑 Acta de Reunión 10 - Reorganización final de componentes
 
 Fecha: 12/12/2025  
 Hora de inicio: 17:00  
 Hora de fin: 17:15  
 Medio: Reunión online (Microsoft Teams)  
 
-## 👥 Asistencia
+### 👥 Asistencia
 
 Ángel de la Osa Díaz Cambronero  
 Enrique Galiana Fernández-Calvillo  
@@ -368,11 +368,11 @@ Héctor García Rubio
 Blanca Alañón Molina  
 Inés Chamorro Rubio  
 
-## 🧭 Tema principal
+### 🧭 Tema principal
 
 Reorganización final de componentes y planificación del cierre del desarrollo
 
-## 🗂️ Detalles de la reunión
+### 🗂️ Detalles de la reunión
 
 Hemos asignado los componentes que faltaban, distribuyendo los últimos 4 componentes entre los miembros del equipo.  
 
@@ -380,25 +380,25 @@ Además, hemos establecido que todos los componentes deberán estar terminados c
 
 La reunión ha servido para dejar cerrada la planificación final del desarrollo y coordinar el trabajo de integración.
 
-## 📅 Planificación y acuerdos
+### 📅 Planificación y acuerdos
 
 • Reasignación de los mismos 4 componentes entre los integrantes  
 • Establecer el miércoles como fecha límite para finalizar los componentes  
 • Integrar todos los componentes en la rama main el viernes  
 
-## 📌 Compromisos para la próxima reunión
+### 📌 Compromisos para la próxima reunión
 
 • Tener todos los componentes completamente finalizados  
 • Dejar el proyecto unificado y estable en la rama main  
 
-### 📑 Acta de Reunión 11 - Revisión final antes de la entrega
+## 📑 Acta de Reunión 11 - Revisión final antes de la entrega
 
 Fecha: 18/12/2025
 Hora de inicio: 18:30
 Hora de fin: 18:50
 Medio: Reunión online (Microsoft Teams)
 
-## 👥 Asistencia
+### 👥 Asistencia
 
 Ángel de la Osa Díaz Cambronero  
 Enrique Galiana Fernández-Calvillo  
@@ -407,11 +407,11 @@ Héctor García Rubio
 Blanca Alañón Molina  
 Inés Chamorro Rubio  
 
-## 🧭 Tema principal
+### 🧭 Tema principal
 
 Revisión del estado del proyecto y cierre de tareas finales antes de la entrega
 
-## 🗂️ Detalles de la reunión
+### 🗂️ Detalles de la reunión
 
 En esta reunión, realizada el día previo a la entrega del trabajo, hemos revisado el estado general del proyecto para comprobar cómo íbamos y detectar qué tareas quedaban pendientes para los detalles finales.
 
@@ -419,7 +419,7 @@ Tras la revisión, hemos identificado que aún quedaban por realizar los tests d
 
 Además, hemos acordado añadir en la wiki de los repositorios de los problemas el enlace al repositorio principal del proyecto.
 
-## 📅 Planificación y acuerdos
+### 📅 Planificación y acuerdos
 
 • Realizar los tests de los componentes  
 • Mergear todos los componentes a la rama main  
@@ -427,6 +427,6 @@ Además, hemos acordado añadir en la wiki de los repositorios de los problemas 
 • Finalizar y dejar listos los documentos del trabajo teórico  
 • Añadir el enlace del repositorio principal en la wiki de los repositorios de los problemas  
 
-## 📌 Compromisos finales
+### 📌 Compromisos finales
 
 • Dejar todo el proyecto completamente finalizado y preparado para la entrega
