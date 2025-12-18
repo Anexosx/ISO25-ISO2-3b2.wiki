@@ -14,7 +14,7 @@
 | [8º](#-acta-de-reunión-8---asignación-de-más-componentes) | Asignación de más componentes | 28/11/2025 |
 | [9º](#-acta-de-reunión-9---seguimiento-y-reasignación-de-componentes) | Seguimiento y reasignación de componentes | 5/12/2025 |
 | [10º](#-acta-de-reunión-10---reorganización-final-de-componentes) | Reorganización final de componentes | 12/12/2025 |
-| [11º](#-acta-de-reunión-11---revisión-final-antes-de-la-entrega) | Revisión final antes de la entrega | 19/12/2025 |
+| [11º](#-acta-de-reunión-11---revisión-final-antes-de-la-entrega) | Revisión final antes de la entrega | 18/12/2025 |
 
 
 
@@ -398,14 +398,14 @@ Hora de inicio: 18:30
 Hora de fin: 18:50
 Medio: Reunión online (Microsoft Teams)
 
-👥 Asistencia
+## 👥 Asistencia
 
-Ángel de la Osa Díaz Cambronero
-Enrique Galiana Fernández-Calvillo
-Raúl Cabello Ávila
-Héctor García Rubio
-Blanca Alañón Molina
-Inés Chamorro Rubio
+Ángel de la Osa Díaz Cambronero  
+Enrique Galiana Fernández-Calvillo  
+Raúl Cabello Ávila  
+Héctor García Rubio  
+Blanca Alañón Molina  
+Inés Chamorro Rubio  
 
 ## 🧭 Tema principal
 
