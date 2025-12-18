@@ -1,10 +1,9 @@
-# ✅ Conclusiones y Autocríticas
+# ✅ Conclusiones 
 
 En este apartado queremos recoger una reflexión final sobre el proyecto y sobre cómo ha sido nuestro trabajo a lo largo de la asignatura. La idea es valorar tanto el desarrollo del proyecto en sí como nuestra forma de trabajar en grupo, lo que hemos aprendido, lo que creemos que ha salido bien y qué aspectos mejoraríamos de cara a un proyecto similar en el futuro.
 
-## Conclusiones
 
-### 📔 Diario del proyecto
+## 📔 Diario del proyecto
 
 Desde el inicio del proyecto hemos intentado seguir una planificación clara y realista, apoyándonos en reuniones semanales y en un reparto del trabajo por componentes. En general, podemos decir que el proyecto ha ido avanzando de forma bastante estable y ordenada. No hemos tenido grandes problemas que nos obligasen a cambiar por completo la planificación ni a rehacer el trabajo ya hecho, lo cual creemos que es una señal positiva de que el planteamiento inicial fue adecuado.
 
@@ -14,7 +13,7 @@ En cuanto a las herramientas, GitHub ha sido fundamental para poder coordinarnos
 
 Aunque en la planificación no se contempla trabajar los fines de semana, en los últimos días si que surgió la necesidad de dedicar algo más de tiempo. Aun así, esto no ha supuesto cambios importantes en la planificación ni ha afectado al desarrollo general del proyecto.
 
-### 👥 Autoevaluación como grupo
+## 👥 Autoevaluación como grupo
 
 Como grupo, creemos que el trabajo que hemos realizado ha sido bueno y bastante constante durante todo el proyecto. En general, hemos mantenido una buena actitud y una comunicación adecuada, haciendo muchas reuniones para repartir tareas, resolver dudas y ver cómo iba avanzando el trabajo. El hecho de ir dejando todo reflejado en la wiki nos ha ayudado mucho a tener siempre claro en qué punto estaba el proyecto y qué quedaba por hacer.
 
@@ -24,13 +23,13 @@ Como punto de mejora, creemos que podríamos haber reforzado antes la parte de p
 
 Por todo ello, consideramos que la nota que nos merecemos como grupo es un 8,5, ya que hemos cumplido con los objetivos planteados, hemos seguido una metodología coherente, hemos documentado correctamente el trabajo y hemos llegado a la entrega final con el proyecto completo y bien organizado.
 
-### 📘 Evaluación de la asignatura
+## 📘 Evaluación de la asignatura
 
 En general, la asignatura nos ha parecido bastante interesante y útil, ya que nos ha permitido trabajar de una forma muy similar a cómo se haría en un entorno real. Tener que planificar el trabajo, documentarlo, coordinarnos como equipo y utilizar herramientas como GitHub o Maven nos ha dado una visión bastante completa de cómo se gestiona un proyecto de software más allá de solo programar.
 
 Como aspecto a mejorar, creemos que al comienzo de la asignatura podría haberse explicado un poco mejor cómo organizar el proyecto y el repositorio, ya que al principio se pierde bastante tiempo intentando entender qué tenemos que hacer y cómo enfocar el trabajo. Aun así, entendemos que la asignatura también busca que aprendamos a adaptarnos y a tomar decisiones sin tenerlo todo completamente definido desde el principio, algo que es bastante habitual en proyectos reales.
 
-### 💡 Consejos para los alumnos del año que viene
+## 💡 Consejos para los alumnos del año que viene
 
 Como consejo para los alumnos del año que viene, creemos que lo más importante es llevar el proyecto al día desde el principio. No solo el código, sino también la wiki y la documentación, dejando constancia de todo lo que se va haciendo, incluidos los errores o cambios que vayan surgiendo porque luego es muy difícil acordarse de todo.
 
