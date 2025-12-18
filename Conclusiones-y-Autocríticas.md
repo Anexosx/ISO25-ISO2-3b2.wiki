@@ -39,8 +39,12 @@ Otro punto importante es aprender bien desde el principio cómo funciona GitHub:
 
 # ✅ Autocríticas
 
-## Inés Chamorro Rubio 
+## Inés Chamorro Rubio (Experta en Git)
 
-A nivel personal, considero que mi calificación final debería ser un 8. Esta nota refleja el esfuerzo constante realizado durante todo el proyecto y la evolución positiva que he tenido a lo largo del cuatrimestre.
+En general, estas prácticas me han parecido muy útiles y bastante cercanas a lo que puede ser un proyecto real en un entorno profesional. Nos han permitido ver cómo se trabaja en equipo, cómo surgen problemas e imprevistos y cómo hay que adaptarse a ellos para poder seguir avanzando. Aunque el laboratorio ha sido algo caótico en algunos momentos, creo que eso también ha sido positivo, ya que nos ha obligado a enfrentarnos a situaciones complicadas y a aprender a resolverlas en grupo, aprendiendo de los errores.
 
-Al comienzo del proyecto, como nos pasó a todos, costó entender bien el funcionamiento del laboratorio y ajustarse a sus requisitos. Sin embargo, con el paso de las semanas y gracias al trabajo continuo, las reuniones y la experiencia que íbamos adquiriendo, fui entendiendo mejor cómo enfocar las tareas, lo que me permitió trabajar mejor.
+A nivel personal, esta experiencia me ha servido para aprender mucho sobre GitHub, ya que al comienzo no tenía demasiada experiencia con esta herramienta. He podido conocer mejor su funcionamiento y darme cuenta de lo útil que es para trabajar en equipo y mantener un proyecto organizado. 
+
+Considero que mi calificación final debería ser un 8. Esta nota refleja el esfuerzo constante realizado durante todo el proyecto y la evolución  a lo largo del cuatrimestre.
+
+Al comienzo del proyecto, como nos pasó a todos, costó entender bien el funcionamiento del laboratorio y ajustarse a sus requisitos. Sin embargo, con el paso de las semanas y gracias al trabajo continuo, las reuniones y la experiencia que íbamos adquiriendo, fui entendiendo mejor cómo enfocar las tareas y cómo encajaban dentro del proyecto global, lo que me permitió trabajar mejor.
