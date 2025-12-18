@@ -413,9 +413,9 @@ Revisión del estado del proyecto y cierre de tareas finales antes de la entrega
 
 ### 🗂️ Detalles de la reunión
 
-En esta reunión, realizada el día previo a la entrega del trabajo, hemos revisado el estado general del proyecto para comprobar cómo íbamos y detectar qué tareas quedaban pendientes para los detalles finales.
+En esta reunión realizada el día previo a la entrega del trabajo, hemos revisado el estado general del proyecto para comprobar cómo íbamos y detectar qué tareas quedaban pendientes para los detalles finales.
 
-Tras la revisión, hemos identificado que aún quedaban por realizar los tests de los componentes, mergear todos los componentes a la rama principal, realizar las conclusiones y autocríticas en la wiki y dejar finalizados los documentos correspondientes al trabajo teórico para su entrega.
+Tras la revisión hemos identificado que aún quedaban por realizar los tests de los componentes, mergear todos los componentes a la rama principal, realizar las conclusiones y autocríticas en la wiki y dejar finalizados los documentos correspondientes al trabajo teórico para su entrega.
 
 Además, hemos acordado añadir en la wiki de los repositorios de los problemas el enlace al repositorio principal del proyecto.
 
