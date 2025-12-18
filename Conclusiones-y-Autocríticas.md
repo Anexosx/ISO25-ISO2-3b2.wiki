@@ -36,3 +36,11 @@ Como consejo para los alumnos del año que viene, creemos que lo más importante
 También pensamos que es clave que desde el principio se tenga claro qué es lo que hay que hacer exactamente. Si algo no entienden algo, es mejor pedir tutorías y preguntar cuanto antes, en lugar de avanzar sin tener claro que es lo que tienen que hacer y tener que rehacer trabajo más adelante.
 
 Otro punto importante es aprender bien desde el principio cómo funciona GitHub: las ramas, los commits, los merges, etc.
+
+# ✅ Autocríticas
+
+## Inés Chamorro Rubio 
+
+A nivel personal, considero que mi calificación final debería ser un 8. Esta nota refleja el esfuerzo constante realizado durante todo el proyecto y la evolución positiva que he tenido a lo largo del cuatrimestre.
+
+Al comienzo del proyecto, como nos pasó a todos, costó entender bien el funcionamiento del laboratorio y ajustarse a sus requisitos. Sin embargo, con el paso de las semanas y gracias al trabajo continuo, las reuniones y la experiencia que íbamos adquiriendo, fui entendiendo mejor cómo enfocar las tareas, lo que me permitió trabajar mejor.
