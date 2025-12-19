@@ -49,6 +49,14 @@ Considero que mi calificación final debería ser un 8. Esta nota refleja el esf
 
 Al comienzo del proyecto, como nos pasó a todos, costó entender bien el funcionamiento del laboratorio y ajustarse a sus requisitos. Sin embargo, con el paso de las semanas y gracias al trabajo continuo, las reuniones y la experiencia que íbamos adquiriendo, fui entendiendo mejor cómo enfocar las tareas y cómo encajaban dentro del proyecto global, lo que me permitió trabajar mejor.
 
+## Enrique Galiana Fernández-Calvillo (Experto en Git)
+
+Estas prácticas me han ayudado en general a saber organizarme bastante mejor, con documentos y métodos predefinidos con antelación para no improvisar en mis proyectos.
+
+También, al ser el experto en Git, he aprendido mucho sobre esta herramienta, y la usaré para todos mis proyectos, ya que es una herramienta muy potente que puede salvarte de posibles pérdidas, o bien también tener todo organizado por pasos/iteraciones para así si corrompes el proyecto poder hacer "rollback".
+
+También la comunicación entre nosotros con reuniones semanales me ha parecido bien, ya que llevábamos un desarrollo uniforme y nos íbamos comentando todo lo que hacíamos y las dudas, así que no había mucha pérdida en general.
+
 ## Raúl Cabello Ávila (Secretario)
 
 Estas prácticas me han parecido interesantes y muy útiles, ya que reflejan bastante bien cómo puede ser nuestro trabajo en el futuro dentro del mundo laboral. El trabajo en equipo, junto con la planificación, el desarrollo y el resto de apartados del proyecto, me han ayudado a tener una visión más amplia de lo que implica realmente la ingeniería de software y todos los procesos que hay detrás.
