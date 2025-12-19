@@ -82,3 +82,13 @@ La realización de las prácticas de la asignatura me ha parecido en general bas
 Como aspecto positivo de esta práctica destacaría el buen trabajo en equipo que hemos realizado, con reuniones semanales y un reparto claro y estructurado de las tareas, sumado a las fechas de entrega de cada tarea asignada, aspecto fundamental en esta asignatura que nos ha permitido realizar un correcto seguimiento de la misma. 
 
 Finalmente, como autocrítica de nuestro proyecto, yo diría que hemos realizado un buen trabajo, bien coordinado y estructurado desde el principio, no obstante, es probable que hayamos cometido errores en aspectos como la organización en el master y demás aspectos a mejorar. Teniendo en cuenta esto, considero que nuestra nota debería estar en torno al 7 o al 8.  
+
+## Ángel de la Osa Diaz Cambronero (Coordinador)
+
+Mi experiencia en la realización de estas prácticas ha sido decente, pero con dificultades. A lo largo del proyecto se ha generado bastante confusión a la hora de ponernos de acuerdo en algunos aspectos, especialmente en la organización de tareas y en la toma de decisiones. Sin embargo, considero que precisamente esta dificultad ha sido una parte importante del aprendizaje, ya que refleja situaciones reales que pueden darse en el trabajo en equipo dentro de una empresa.
+
+Estas prácticas han sido útiles para entender mejor cómo se trabaja en un entorno parecido al profesional, donde la comunicación, la coordinación son fundamentales. 
+
+Además, el proyecto me ha servido para aprender a usar mejor herramientas que apenas conocía, especialmente GitHub. Antes de estas prácticas tenía un conocimiento muy básico de esta plataforma, y gracias al trabajo colaborativo he aprendido a manejarla con más soltura.
+
+En conjunto, considero que el esfuerzo realizado y el aprendizaje adquirido han sido adecuados. Aunque hay aspectos que podrían mejorarse, el resultado final refleja una evolución positiva. Por ello, la calificación que me pondría a nivel personal sería un 7,5, ya que creo que el trabajo realizado ha sido correcto y formativo, pero nos hace falta mejorar.
