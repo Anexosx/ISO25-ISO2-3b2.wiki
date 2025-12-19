@@ -48,3 +48,11 @@ A nivel personal, esta experiencia me ha servido para aprender mucho sobre GitHu
 Considero que mi calificación final debería ser un 8. Esta nota refleja el esfuerzo constante realizado durante todo el proyecto y la evolución  a lo largo del cuatrimestre.
 
 Al comienzo del proyecto, como nos pasó a todos, costó entender bien el funcionamiento del laboratorio y ajustarse a sus requisitos. Sin embargo, con el paso de las semanas y gracias al trabajo continuo, las reuniones y la experiencia que íbamos adquiriendo, fui entendiendo mejor cómo enfocar las tareas y cómo encajaban dentro del proyecto global, lo que me permitió trabajar mejor.
+
+## Raúl Cabello Ávila (Secretario)
+
+Estas prácticas me han parecido interesantes y muy útiles, ya que reflejan bastante bien cómo puede ser nuestro trabajo en el futuro dentro del mundo laboral. El trabajo en equipo, junto con la planificación, el desarrollo y el resto de apartados del proyecto, me han ayudado a tener una visión más amplia de lo que implica realmente la ingeniería de software y todos los procesos que hay detrás.
+
+Gracias a estas prácticas he podido aprender y utilizar tecnologías que no conocía anteriormente y que he comprobado que son muy útiles y necesarias. Herramientas como GitHub o Maven me han permitido entender mejor cómo se trabaja de forma colaborativa y organizada en un proyecto real.
+
+Mirando todo el trabajo realizado y el esfuerzo mantenido durante el desarrollo de las prácticas, considero que la calificación final debería ser un 8, ya que creo que el seguimiento y la realización del proyecto han sido correctos. Aunque aún estemos lejos de la perfección, pienso que el resultado obtenido es bastante bueno y refleja el aprendizaje adquirido.
