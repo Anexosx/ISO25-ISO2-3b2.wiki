@@ -57,6 +57,8 @@ También, al ser el experto en Git, he aprendido mucho sobre esta herramienta, y
 
 También la comunicación entre nosotros con reuniones semanales me ha parecido bien, ya que llevábamos un desarrollo uniforme y nos íbamos comentando todo lo que hacíamos y las dudas, así que no había mucha pérdida en general.
 
+Siendo sinceros, considero que la calificación final del proyecto debería ser sobre el 6,5. Aunque nos hayamos distribuido bien el trabajo y demás, la organización que tenemos para el proyecto final es bastante pobre como se puede ver en el master. Aunque no todo sea el desarrollo en esta práctica, debería de haber explicado el patrón a seguir previamente modularizando los componentes para que quedase un master limpio. Pero quitando eso, la organización para crear las issues, organizarnos estas y ejecutarlas, me ha parecido bien.
+
 ## Raúl Cabello Ávila (Secretario)
 
 Estas prácticas me han parecido interesantes y muy útiles, ya que reflejan bastante bien cómo puede ser nuestro trabajo en el futuro dentro del mundo laboral. El trabajo en equipo, junto con la planificación, el desarrollo y el resto de apartados del proyecto, me han ayudado a tener una visión más amplia de lo que implica realmente la ingeniería de software y todos los procesos que hay detrás.
