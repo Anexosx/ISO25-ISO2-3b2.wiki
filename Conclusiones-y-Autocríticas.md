@@ -74,3 +74,11 @@ Mi experiencia en cuanto a la realización de estas prácticas ha sido buena. Al
 La coordinación y comunicación del equipo ha sido muy buena, lo que nos facilitaba el reparto de las tareas y la resolución de las dudas que nos surgían. Este trabajo me ha ayudado a entender mejor las herramientas que hemos usado, como GitHub, que sabía lo básico pero gracias a estas prácticas he aprendido a manejarlo mejor. Además, he aprendido a utilizar Maven, que al principio fue algo complicado entender su funcionamiento, pero al final he comprobado que es una herramienta muy útil.
 
 Por último, considero que la organización del equipo al realizar el trabajo ha sido buena, permitiendo tener un ritmo constante en el desarrollo de las prácticas y en el cumplimiento de las tareas planteadas que teníamos que realizar. Teniendo en cuenta el esfuerzo realizado y el aprendizaje adquirido a lo largo del proyecto, la calificación final del proyecto debería ser un 7/7,5.
+
+## Héctor García Rubio (Experto en Maven)
+
+La realización de las prácticas de la asignatura me ha parecido en general bastante útil, puesto que hemos aprendido aspectos básicos relacionados con los procedimientos de desarrollo de software que serán imprescindibles en nuestro futuro laboral, así como el uso de herramientas útiles como GitHub o Maven.
+
+Como aspecto positivo de esta práctica destacaría el buen trabajo en equipo que hemos realizado, con reuniones semanales y un reparto claro y estructurado de las tareas, sumado a las fechas de entrega de cada tarea asignada, aspecto fundamental en esta asignatura que nos ha permitido realizar un correcto seguimiento de la misma. 
+
+Finalmente, como autocrítica de nuestro proyecto, yo diría que hemos realizado un buen trabajo, bien coordinado y estructurado desde el principio, no obstante, es probable que hayamos cometido errores en aspectos como la organización en el master y demás aspectos a mejorar. Teniendo en cuenta esto, considero que nuestra nota debería estar en torno al 7 o al 8.  
