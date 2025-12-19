@@ -66,3 +66,11 @@ Estas prácticas me han parecido interesantes y muy útiles, ya que reflejan bas
 Gracias a estas prácticas he podido aprender y utilizar tecnologías que no conocía anteriormente y que he comprobado que son muy útiles y necesarias. Herramientas como GitHub o Maven me han permitido entender mejor cómo se trabaja de forma colaborativa y organizada en un proyecto real.
 
 Mirando todo el trabajo realizado y el esfuerzo mantenido durante el desarrollo de las prácticas, considero que la calificación final debería ser un 8, ya que creo que el seguimiento y la realización del proyecto han sido correctos. Aunque aún estemos lejos de la perfección, pienso que el resultado obtenido es bastante bueno y refleja el aprendizaje adquirido.
+
+## Blanca Alañón Molina (Experta en Maven)
+
+Mi experiencia en cuanto a la realización de estas prácticas ha sido buena. Al principio me costó un poco seguirlas, porque las explicaciones de lo que teníamos que realizar no quedaba muy claro, pero con el paso de las semanas y gracias a las reuniones semanales que hacíamos en equipo y la buena comunicación entre nosotros, fui entendiendo mejor el desarrollo de las prácticas.
+
+La coordinación y comunicación del equipo ha sido muy buena lo que nos facilitaba el reparto de las tareas y la resolución de las dudas que surgían. Este trabajo me ha ayudado a entender mejor las herramientas que hemos usado, como GitHub, que sabía lo básico pero gracias a estas prácticas he aprendido a manejarlo mejor. Además, he aprendido a utilizar Maven, que al principio fue algo complicado de entender su funcionamiento, pero al final he comprobado que es una herramienta muy útil.
+
+Por último, considero que la organización del equipo al realizar el trabajo ha sido buena, permitiendo tener un ritmo constante en el desarrollo de las prácticas y en el cumplimiento de las tareas planteadas que teníamos que realizar. Teniendo en cuenta el esfuerzo realizado y el aprendizaje adquirido a lo largo del proyecto, la calificación final del proyecto debería ser un 7/7,5.
