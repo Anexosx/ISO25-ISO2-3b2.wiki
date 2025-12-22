@@ -31,7 +31,7 @@ El objetivo es facilitar el seguimiento del trabajo tanto al profesorado como a 
 
 | **Documento** | **Enlace** | **Día** |
 |---------------|------------|---------|
-| Casos de Uso | [📄 Descargar](https://github.com/Anexosx/ISO25-ISO2-3b2.wiki/blob/main/Casos_de_Uso.docx?raw=true) | --- |
+| Casos de Uso | [📄 Descargar](https://github.com/user-attachments/files/24298878/Casos.de.uso.pdf)| --- |
 | Calidad | [📄 Descargar](https://github.com/user-attachments/files/23552817/ISO_Calidad.pdf) | 14/11/2025 |
 | Plan de Gestión de Configuración | [📄 Descargar](https://github.com/user-attachments/files/23552827/Plan.de.Gestion.de.Configuracion.pdf) | 14/11/2025 |
 | Proceso Unificado de Desarrollo | [📄 Descargar](https://github.com/user-attachments/files/23552831/PROCESO.UNIFICADO.DE.DESARROLLO.pdf) | 14/11/2025 |
